@@ -1,0 +1,229 @@
+- generic [ref=e5]:
+  - generic: 
+  - generic [ref=e7]:
+    - generic [ref=e13]:
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - paragraph [ref=e19]:
+            - link "Training Center Locations" [ref=e20] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+      - list [ref=e24]:
+        - listitem [ref=e25]:
+          - paragraph [ref=e26]:
+            - 'link "Head Quarters : (540) 907-2049" [ref=e27] [cursor=pointer]':
+              - /url: tel:5409072049
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - paragraph [ref=e33]:
+            - link "info@dodtc.com" [ref=e34] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+    - generic [ref=e42]:
+      - link "https://dodtc.com" [ref=e47] [cursor=pointer]:
+        - /url: https://dodtc.com
+        - img "DoD_Training _Center" [ref=e49]
+      - list [ref=e50]:
+        - listitem [ref=e51]:
+          - link "Courses" [ref=e52] [cursor=pointer]:
+            - /url: https://dodtc.com/courses-list
+            - generic [ref=e53]:
+              - text: Courses
+              - button "Toggle submenu" [ref=e54]: 
+        - listitem [ref=e55]:
+          - link "Contact Us" [ref=e56] [cursor=pointer]:
+            - /url: https://dodtc.com/contact-us-new
+            - generic [ref=e57]: Contact Us
+        - listitem [ref=e58]:
+          - button "More " [ref=e59] [cursor=pointer]:
+            - text: More
+            - generic [ref=e60]: 
+        - listitem [ref=e61]:
+          - link "Login" [ref=e62] [cursor=pointer]:
+            - /url: https://lms.dodtc.com
+            - generic [ref=e63]: Login
+        - listitem [ref=e64]:
+          - button [ref=e66] [cursor=pointer]:
+            - img [ref=e67]
+        - listitem [ref=e69]:
+          - button "Shopping cart" [ref=e72] [cursor=pointer]:
+            - img [ref=e73]
+    - text: 
+    - generic [ref=e84]:
+      - generic [ref=e88]:
+        - heading "Targeted Cybersecurity Training and Certification" [level=1] [ref=e89]
+        - heading "In-Depth Exam Preparation and Practical Training" [level=2] [ref=e90]
+        - paragraph [ref=e91]: Unlock your potential with our integrated exam preparation and hands-on training. Stay ahead in the ever-evolving digital landscape with our tailored programs.
+        - link "COURSES" [ref=e93] [cursor=pointer]:
+          - /url: https://dodtc.com/courses-list
+      - button [ref=e94] [cursor=pointer]
+      - button [ref=e95] [cursor=pointer]
+    - generic [ref=e101]:
+      - heading "Upcoming Courses" [level=2] [ref=e105]
+      - generic [ref=e108]:
+        - img [ref=e110]
+        - link "VIEW ALL COURSES" [ref=e113] [cursor=pointer]:
+          - /url: https://dodtc.com/courses-list
+    - generic [ref=e119]:
+      - heading "Why Choose Us" [level=2] [ref=e123]
+      - generic [ref=e126]:
+        - generic [ref=e138]:
+          - img "Slide 1" [ref=e139]
+          - img "Slide 2" [ref=e140]
+          - img "Slide 3" [ref=e141]
+          - img "Slide 4" [ref=e142]
+          - img "Slide 5" [ref=e143]
+          - img "Slide 6" [ref=e144]
+          - img "Slide 7" [ref=e145]
+          - img "Slide 8" [ref=e146]
+        - generic [ref=e147]:
+          - generic [ref=e149]:
+            - strong [ref=e150]: Government/Military Compliance
+            - paragraph [ref=e151]: We specialize in delivering comprehensive cybersecurity training designed to meet DoDD 8140 compliance requirements.
+          - generic [ref=e153]:
+            - strong [ref=e154]: Pearson Vue Mobile Testing Center
+            - paragraph [ref=e155]: As a Certified Pearson Vue Mobile Testing Center, we offer the convenience of onsite testing at the conclusion of bootcamps.
+          - generic [ref=e157]:
+            - strong [ref=e158]: Flexible and Convenient Learning Options
+            - paragraph [ref=e159]: Enjoy flexible and convenient learning options that fit your busy schedule, including online and in-person classes.
+          - generic [ref=e161]:
+            - strong [ref=e162]: Experienced and Qualified Instructors
+            - paragraph [ref=e163]: Learn from experienced instructors who bring real-world expertise and insights to every lesson.
+    - generic [ref=e165]:
+      - heading "Advance Your Skills With Our Courses" [level=2] [ref=e173]
+      - generic [ref=e180]:
+        - img [ref=e182]
+        - link "VIEW ALL COURSES" [ref=e184] [cursor=pointer]:
+          - /url: https://dodtc.com/courses-list
+    - generic [ref=e190]:
+      - 'heading "COOL & Tuition Assistance: Empowering Career Growth." [level=2] [ref=e194]'
+      - heading "Empower your future today with DoDTC—unlock educational opportunities, earn certifications, and boost your career with COOL & Tuition Assistance." [level=2] [ref=e198]
+      - list [ref=e202]:
+        - listitem [ref=e203]:
+          - paragraph [ref=e204]:
+            - text: Reach out to DoD Training Center via Email,
+            - link "info@dodtc.com" [ref=e205] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+            - text: ", or by phone to discuss current available options for tuition assistance along with available options for payment plans."
+    - generic [ref=e221]:
+      - heading "Our Trusted Partners In Cybersecurity Excellence." [level=2] [ref=e227]:
+        - text: Our
+        - emphasis [ref=e228]: Trusted Partners
+        - text: In Cybersecurity Excellence.
+      - generic [ref=e230]:
+        - link "https://cyberbytesfoundation.org" [ref=e234] [cursor=pointer]:
+          - /url: https://cyberbytesfoundation.org
+        - link "https://www.cyberranges.com" [ref=e239] [cursor=pointer]:
+          - /url: https://www.cyberranges.com
+        - link "https://clover4sports.com" [ref=e244] [cursor=pointer]:
+          - /url: https://clover4sports.com
+        - link "https://www.hsoc-cyber.com" [ref=e249] [cursor=pointer]:
+          - /url: https://www.hsoc-cyber.com
+    - generic [ref=e252]:
+      - heading "Testimonials" [level=2] [ref=e260]
+      - generic [ref=e262]:
+        - generic [ref=e264]:
+          - heading "Unveil Inspiring Success Stories from Our Alumini. Listen to the Jaw-Dropping Transformations in Their Careers." [level=2] [ref=e273]
+          - heading "\"DoDTC's Security Plus course, with instructor Raymond Hughes, offers comprehensive training, including the SQL injection lab, for effective exam prep. The program, supported by mentors like Akyli, goes beyond exams to showcase real-life cybersecurity applications.\"" [level=2] [ref=e277]
+          - heading "Alanis P." [level=2] [ref=e281]:
+            - strong [ref=e282]: Alanis P.
+          - heading "civilian alumni" [level=2] [ref=e286]:
+            - strong [ref=e287]: civilian alumni
+        - generic [ref=e294]:
+          - heading "Experience the power of our transformative programs. Join our amazing graduates on a thrilling journey of breakthroughs and achievements." [level=2] [ref=e303]
+          - heading "“Despite initial hesitations, the course exceeded expectations, creating a comfortable learning environment with a knowledgeable and personable instructor, like Ray. His thorough explanations, ample resources, and effective homework preparation ensured a successful outcome, and I confidently passed the test. Highly recommend!”" [level=2] [ref=e307]
+          - heading "Celeste" [level=2] [ref=e311]:
+            - strong [ref=e312]: Celeste
+          - heading "military alumni" [level=2] [ref=e316]:
+            - strong [ref=e317]: military alumni
+        - generic [ref=e324]:
+          - heading "Discover Captivating Tales from an Industry Contractor. Witness the Impact of Our Programs. Peek into Our Dynamic Partnership." [level=2] [ref=e333]
+          - heading "“As Ops Director at Leidos, I've relied on DoD training for five years. Military personnel should plan their IT career path, utilize funds for certifications, and emphasize career goals in interviews. DoD training's success rate and networking opportunities make them my top choice.”" [level=2] [ref=e337]
+          - heading "John H." [level=2] [ref=e341]:
+            - strong [ref=e342]: John H.
+          - heading "industry contractors" [level=2] [ref=e346]:
+            - strong [ref=e347]: industry contractors
+      - link "view all reviews" [ref=e358] [cursor=pointer]:
+        - /url: https://dodtc.com/reviews
+        - generic [ref=e360]: view all reviews
+    - generic [ref=e366]:
+      - heading "Our Clients" [level=2] [ref=e370]
+      - generic [ref=e374]:
+        - generic [ref=e375]:
+          - img "Client 10" [ref=e377] [cursor=pointer]
+          - img "Client 9" [ref=e379] [cursor=pointer]
+          - img "Client 1" [ref=e381] [cursor=pointer]
+          - img "Client 2" [ref=e383] [cursor=pointer]
+          - img "Client 3" [ref=e385] [cursor=pointer]
+          - img "Client 4" [ref=e387] [cursor=pointer]
+          - img "Client 5" [ref=e389] [cursor=pointer]
+          - img "Client 6" [ref=e391] [cursor=pointer]
+          - img "Client 7" [ref=e393] [cursor=pointer]
+          - img "Client 8" [ref=e395] [cursor=pointer]
+          - img "Client 9" [ref=e397] [cursor=pointer]
+          - img "Client 10" [ref=e399] [cursor=pointer]
+          - img "Client 1" [ref=e401] [cursor=pointer]
+          - img "Client 2" [ref=e403] [cursor=pointer]
+        - button "Prev" [ref=e404] [cursor=pointer]:
+          - img "Prev" [ref=e405]
+        - button "Next" [ref=e406] [cursor=pointer]:
+          - img "Next" [ref=e407]
+    - generic [ref=e409]:
+      - generic [ref=e411]:
+        - generic [ref=e413]:
+          - link "https://dodtc.com" [ref=e417] [cursor=pointer]:
+            - /url: https://dodtc.com
+          - paragraph [ref=e422]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+          - generic [ref=e425]:
+            - link "Facebook" [ref=e426] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61571459169535
+              - img "social media icon" [ref=e427]
+            - link "LinkedIn" [ref=e428] [cursor=pointer]:
+              - /url: https://linkedin.com/company/dodtrainingcenter/
+              - img "social media icon" [ref=e429]
+            - link "Instagram" [ref=e430] [cursor=pointer]:
+              - /url: https://www.instagram.com/dodtraining/
+              - img "social media icon" [ref=e431]
+        - generic [ref=e433]:
+          - heading "Quick Links" [level=1] [ref=e437]
+          - generic [ref=e440]:
+            - paragraph [ref=e441]:
+              - link "Courses" [ref=e442] [cursor=pointer]:
+                - /url: https://dodtc.com/courses-list
+            - paragraph [ref=e443]:
+              - link "About Us" [ref=e444] [cursor=pointer]:
+                - /url: https://dodtc.com/about-us
+            - paragraph [ref=e445]:
+              - link "Contact Us" [ref=e446] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+            - paragraph [ref=e447]:
+              - link "Privacy Policy" [ref=e448] [cursor=pointer]:
+                - /url: https://dodtc.com/privacy-policy
+              - link "Course Catalog" [ref=e449] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+            - paragraph [ref=e450]:
+              - link "Training Service List" [ref=e451] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+        - generic [ref=e453]:
+          - heading "Contact Info" [level=1] [ref=e457]
+          - generic [ref=e460]:
+            - paragraph [ref=e461]:
+              - strong [ref=e462]: EMAIL
+            - paragraph [ref=e463]:
+              - link "info@dodtc.com" [ref=e464] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+          - generic [ref=e467]:
+            - paragraph [ref=e468]:
+              - strong [ref=e469]: PHONE NUMBER
+            - paragraph [ref=e470]: "Main Line/East Coast: (540) 907-2049"
+            - paragraph [ref=e471]:
+              - text: "West Coast:"
+              - link "858-215-6174" [ref=e472] [cursor=pointer]:
+                - /url: tel:8582156174
+          - generic [ref=e475]:
+            - paragraph [ref=e476]:
+              - strong [ref=e477]: HEADQUARTERS
+            - paragraph [ref=e478]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+      - paragraph [ref=e486]:
+        - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+        - link "Digital Agency" [ref=e487] [cursor=pointer]:
+          - /url: https://www.mitash.com.au
+        - strong [ref=e488]: MITASH

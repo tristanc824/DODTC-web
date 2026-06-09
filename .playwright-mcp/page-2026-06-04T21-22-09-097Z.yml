@@ -1,0 +1,254 @@
+- generic [ref=e2]:
+  - alert [ref=e3]: ISACA CISM
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - paragraph [ref=e9]:
+        - text: We use cookies to improve your experience on our site. By using our site, you consent to the use of cookies. Rejecting cookies will prevent non-essential cookies from loading.
+        - link "Learn more" [ref=e10] [cursor=pointer]:
+          - /url: https://dodtc.com/privacy-policy
+      - generic [ref=e11]:
+        - button "Accept all" [ref=e12] [cursor=pointer]
+        - button "Accept essential" [ref=e13] [cursor=pointer]
+    - generic: 
+    - generic [ref=e15]:
+      - generic [ref=e21]:
+        - list [ref=e25]:
+          - listitem [ref=e26]:
+            - paragraph [ref=e27]:
+              - link "Training Center Locations" [ref=e28] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+        - list [ref=e32]:
+          - listitem [ref=e33]:
+            - paragraph [ref=e34]:
+              - 'link "Head Quarters : (540) 907-2049" [ref=e35] [cursor=pointer]':
+                - /url: tel:5409072049
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - paragraph [ref=e41]:
+              - link "info@dodtc.com" [ref=e42] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+      - text: 
+      - generic [ref=e50]:
+        - link "https://dodtc.com" [ref=e55] [cursor=pointer]:
+          - /url: https://dodtc.com
+          - img "DoD_Training _Center" [ref=e57]
+        - list [ref=e58]:
+          - listitem [ref=e59]:
+            - link "Courses" [ref=e60] [cursor=pointer]:
+              - /url: https://dodtc.com/courses-list
+              - generic [ref=e61]:
+                - text: Courses
+                - button "Toggle submenu" [ref=e62]: 
+          - listitem [ref=e63]:
+            - link "Contact Us" [ref=e64] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+              - generic [ref=e65]: Contact Us
+          - listitem [ref=e66]:
+            - button "More " [ref=e67] [cursor=pointer]:
+              - text: More
+              - generic [ref=e68]: 
+          - listitem [ref=e69]:
+            - link "Login" [ref=e70] [cursor=pointer]:
+              - /url: https://lms.dodtc.com
+              - generic [ref=e71]: Login
+          - listitem [ref=e72]:
+            - button [ref=e74] [cursor=pointer]:
+              - img [ref=e75]
+          - listitem [ref=e77]:
+            - button "Shopping cart" [ref=e80] [cursor=pointer]:
+              - img [ref=e81]
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - img "ISACA CISM" [ref=e95]
+              - button "Add to wishlist" [ref=e96] [cursor=pointer]:
+                - img [ref=e97]
+            - img "ISACA CISM – Image 1" [ref=e100] [cursor=pointer]
+          - generic [ref=e101]:
+            - paragraph [ref=e102]: ISACA CISM
+            - paragraph [ref=e104]: Currently unavailable
+            - generic [ref=e106]:
+              - paragraph [ref=e107]: Quantity
+              - generic:
+                - button "Decrease quantity"
+                - textbox "Quantity": "1"
+                - button "Increase quantity" [disabled]
+            - generic [ref=e109]:
+              - button "Add to Cart" [disabled] [ref=e110]
+              - button "Buy now" [disabled] [ref=e111]
+            - generic [ref=e112]:
+              - paragraph [ref=e113]:
+                - strong [ref=e114]: Overview
+              - paragraph [ref=e115]: The ISACA Certified Information Security Manager (CISM) certification is crucial for information security management professionals. Our bootcamp builds a solid foundation, focusing on strategic planning, risk management, and governance. This comprehensive preparation equips participants with the knowledge and skills needed to align security strategies with business goals needed to confidently pass the CISM exam.
+              - paragraph [ref=e116]:
+                - strong [ref=e117]: DoDTC Bootcamp to the Rescue
+              - paragraph [ref=e118]: Experience 37.5 hours of focused training across 5 days, featuring lectures, labs, and practice exams.
+              - paragraph [ref=e119]:
+                - strong [ref=e120]: "The curriculum covers:"
+              - paragraph [ref=e121]: 1. Information Security Governance
+              - paragraph [ref=e122]: 2. Information Risk Management
+              - paragraph [ref=e123]: 3. Information Security Incident Management
+              - paragraph [ref=e124]: 4. Information Security Program Development and Management
+              - paragraph [ref=e125]:
+                - strong [ref=e126]: Key Benefits
+              - list [ref=e127]:
+                - listitem [ref=e128]:
+                  - paragraph [ref=e129]: Develop advanced Governance and Risk management skills
+                - listitem [ref=e130]:
+                  - paragraph [ref=e131]: Learn to manage and respond to security incidents
+                - listitem [ref=e132]:
+                  - paragraph [ref=e133]: Learn to effectively manage and protect information assets
+                - listitem [ref=e134]:
+                  - paragraph [ref=e135]: Prepare with hands-on labs and practice quizzes
+              - paragraph [ref=e136]:
+                - strong [ref=e137]: Features
+              - list [ref=e138]:
+                - listitem [ref=e139]:
+                  - paragraph [ref=e140]: Expert-led sessions and real-life scenarios
+                - listitem [ref=e141]:
+                  - paragraph [ref=e142]: Limited class size for effective learning
+                - listitem [ref=e143]:
+                  - paragraph [ref=e144]: Flexible scheduling options
+              - paragraph [ref=e145]:
+                - strong [ref=e146]: Custom Training Schedule
+              - paragraph [ref=e147]: Customize your training with private and evening classes. Reach out to schedule your bootcamp.
+            - button "Toggle description" [ref=e148] [cursor=pointer]: Show More
+        - generic [ref=e149]:
+          - generic [ref=e150]:
+            - heading "You may also like" [level=2] [ref=e151]
+            - generic [ref=e155]:
+              - button "Add to wishlist" [ref=e156] [cursor=pointer]:
+                - img [ref=e157]
+              - link "ISACA CISA + ISACA CISA + Currently unavailable" [ref=e159] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/isaca-cisa
+                - generic [ref=e160]:
+                  - img "ISACA CISA +" [ref=e162]
+                  - paragraph [ref=e163]: ISACA CISA +
+                  - generic [ref=e164]: Currently unavailable
+          - generic [ref=e165]:
+            - heading "Customer Reviews" [level=2] [ref=e166]
+            - generic [ref=e167]:
+              - generic [ref=e169]:
+                - heading "Average Ratings" [level=3] [ref=e170]
+                - generic [ref=e171]: 0/5
+                - generic [ref=e173]:
+                  - img [ref=e175]
+                  - img [ref=e180]
+                  - img [ref=e185]
+                  - img [ref=e190]
+                  - img [ref=e195]
+                - paragraph [ref=e199]: 0 reviews
+                - generic [ref=e200]:
+                  - generic [ref=e201]:
+                    - text: "5"
+                    - img [ref=e202]
+                  - generic [ref=e207]: 0%
+                - generic [ref=e208]:
+                  - generic [ref=e209]:
+                    - text: "4"
+                    - img [ref=e210]
+                  - generic [ref=e215]: 0%
+                - generic [ref=e216]:
+                  - generic [ref=e217]:
+                    - text: "3"
+                    - img [ref=e218]
+                  - generic [ref=e223]: 0%
+                - generic [ref=e224]:
+                  - generic [ref=e225]:
+                    - text: "2"
+                    - img [ref=e226]
+                  - generic [ref=e231]: 0%
+                - generic [ref=e232]:
+                  - generic [ref=e233]:
+                    - text: "1"
+                    - img [ref=e234]
+                  - generic [ref=e239]: 0%
+              - generic [ref=e241]:
+                - img "Rating star" [ref=e242]
+                - heading "Write a review" [level=2] [ref=e243]
+                - paragraph [ref=e244]: Be the first one to review this product
+                - button "Write a review" [ref=e245] [cursor=pointer]
+      - generic [ref=e251]:
+        - heading "Our Clients" [level=2] [ref=e255]
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - img "Client 10" [ref=e262] [cursor=pointer]
+            - img "Client 9" [ref=e264] [cursor=pointer]
+            - img "Client 1" [ref=e266] [cursor=pointer]
+            - img "Client 2" [ref=e268] [cursor=pointer]
+            - img "Client 3" [ref=e270] [cursor=pointer]
+            - img "Client 4" [ref=e272] [cursor=pointer]
+            - img "Client 5" [ref=e274] [cursor=pointer]
+            - img "Client 6" [ref=e276] [cursor=pointer]
+            - img "Client 7" [ref=e278] [cursor=pointer]
+            - img "Client 8" [ref=e280] [cursor=pointer]
+            - img "Client 9" [ref=e282] [cursor=pointer]
+            - img "Client 10" [ref=e284] [cursor=pointer]
+            - img "Client 1" [ref=e286] [cursor=pointer]
+            - img "Client 2" [ref=e288] [cursor=pointer]
+          - button "Prev" [ref=e289] [cursor=pointer]:
+            - img "Prev" [ref=e290]
+          - button "Next" [ref=e291] [cursor=pointer]:
+            - img "Next" [ref=e292]
+      - generic [ref=e294]:
+        - generic [ref=e296]:
+          - generic [ref=e298]:
+            - link "https://dodtc.com" [ref=e302] [cursor=pointer]:
+              - /url: https://dodtc.com
+            - paragraph [ref=e307]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+            - generic [ref=e310]:
+              - link "Facebook" [ref=e311] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61571459169535
+                - img "social media icon" [ref=e312]
+              - link "LinkedIn" [ref=e313] [cursor=pointer]:
+                - /url: https://linkedin.com/company/dodtrainingcenter/
+                - img "social media icon" [ref=e314]
+              - link "Instagram" [ref=e315] [cursor=pointer]:
+                - /url: https://www.instagram.com/dodtraining/
+                - img "social media icon" [ref=e316]
+          - generic [ref=e318]:
+            - heading "Quick Links" [level=1] [ref=e322]
+            - generic [ref=e325]:
+              - paragraph [ref=e326]:
+                - link "Courses" [ref=e327] [cursor=pointer]:
+                  - /url: https://dodtc.com/courses-list
+              - paragraph [ref=e328]:
+                - link "About Us" [ref=e329] [cursor=pointer]:
+                  - /url: https://dodtc.com/about-us
+              - paragraph [ref=e330]:
+                - link "Contact Us" [ref=e331] [cursor=pointer]:
+                  - /url: https://dodtc.com/contact-us-new
+              - paragraph [ref=e332]:
+                - link "Privacy Policy" [ref=e333] [cursor=pointer]:
+                  - /url: https://dodtc.com/privacy-policy
+                - link "Course Catalog" [ref=e334] [cursor=pointer]:
+                  - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+              - paragraph [ref=e335]:
+                - link "Training Service List" [ref=e336] [cursor=pointer]:
+                  - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+          - generic [ref=e338]:
+            - heading "Contact Info" [level=1] [ref=e342]
+            - generic [ref=e345]:
+              - paragraph [ref=e346]:
+                - strong [ref=e347]: EMAIL
+              - paragraph [ref=e348]:
+                - link "info@dodtc.com" [ref=e349] [cursor=pointer]:
+                  - /url: mailto:info@dodtc.com
+            - generic [ref=e352]:
+              - paragraph [ref=e353]:
+                - strong [ref=e354]: PHONE NUMBER
+              - paragraph [ref=e355]: "Main Line/East Coast: (540) 907-2049"
+              - paragraph [ref=e356]:
+                - text: "West Coast:"
+                - link "858-215-6174" [ref=e357] [cursor=pointer]:
+                  - /url: tel:8582156174
+            - generic [ref=e360]:
+              - paragraph [ref=e361]:
+                - strong [ref=e362]: HEADQUARTERS
+              - paragraph [ref=e363]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+        - paragraph [ref=e371]:
+          - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+          - link "Digital Agency" [ref=e372] [cursor=pointer]:
+            - /url: https://www.mitash.com.au
+          - strong [ref=e373]: MITASH

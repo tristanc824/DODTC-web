@@ -1,0 +1,175 @@
+- generic [ref=e5]:
+  - generic: 
+  - generic [ref=e7]:
+    - generic [ref=e13]:
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - paragraph [ref=e19]:
+            - link "Training Center Locations" [ref=e20] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+      - list [ref=e24]:
+        - listitem [ref=e25]:
+          - paragraph [ref=e26]:
+            - 'link "Head Quarters : (540) 907-2049" [ref=e27] [cursor=pointer]':
+              - /url: tel:5409072049
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - paragraph [ref=e33]:
+            - link "info@dodtc.com" [ref=e34] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+    - text: 
+    - generic [ref=e42]:
+      - link "https://dodtc.com" [ref=e47] [cursor=pointer]:
+        - /url: https://dodtc.com
+        - img "DoD_Training _Center" [ref=e49]
+      - list [ref=e50]:
+        - listitem [ref=e51]:
+          - link "Courses" [ref=e52] [cursor=pointer]:
+            - /url: https://dodtc.com/courses-list
+            - generic [ref=e53]:
+              - text: Courses
+              - button "Toggle submenu" [ref=e54]: 
+        - listitem [ref=e55]:
+          - link "Contact Us" [ref=e56] [cursor=pointer]:
+            - /url: https://dodtc.com/contact-us-new
+            - generic [ref=e57]: Contact Us
+        - listitem [ref=e58]:
+          - button "More " [ref=e59] [cursor=pointer]:
+            - text: More
+            - generic [ref=e60]: 
+        - listitem [ref=e61]:
+          - link "Login" [ref=e62] [cursor=pointer]:
+            - /url: https://lms.dodtc.com
+            - generic [ref=e63]: Login
+        - listitem [ref=e64]:
+          - button [ref=e66] [cursor=pointer]:
+            - img [ref=e67]
+        - listitem [ref=e69]:
+          - button "Shopping cart" [ref=e72] [cursor=pointer]:
+            - img [ref=e73]
+    - generic [ref=e81]:
+      - paragraph [ref=e85]: About Us
+      - paragraph [ref=e89]: Empower your future with hands-on, expert-led cybersecurity training at DoD Training Center. Master practical skills to overcome digital challenges and achieve your unique career goals with confidence.
+    - generic [ref=e98]:
+      - heading "Meet Your Instructors" [level=1] [ref=e106]
+      - generic [ref=e117]:
+        - heading "Pierre Colombel" [level=1] [ref=e121]
+        - heading "About" [level=1] [ref=e125]
+        - paragraph [ref=e129]: Pierre, CEO and Founder of DoD Training Center (DoDTC), leads IT and Cyber Security training programs that foster rapid development for military, government contractors, and civilians. He has trained key figures in Technology, Leadership, and Cyber Security across various sectors. Pierre excels in certification training, mentorship, and project management, focusing on information security, Windows technology, IT system security, and technical project management.
+        - heading "Distinction" [level=1] [ref=e133]
+        - heading "Pierre’s approach to IT and cybersecurity training is marked by confidence, consistency, and professionalism. His hands-on methods have earned the trust of corporations, individuals, and military officials. DoDTC’s innovative teaching and practice exams help students excel in certifications and careers, providing the skills and confidence for success." [level=5] [ref=e137]
+        - paragraph [ref=e141]:
+          - strong [ref=e142]: You Can Sleep When You’re Certified
+      - generic [ref=e146]:
+        - heading "Raymond Hughes" [level=1] [ref=e150]
+        - heading "About" [level=1] [ref=e154]
+        - paragraph [ref=e158]: Raymond Hughes, ITC - USN (ret), a Los Angeles native, served over 20 years in the Navy, excelling as an Information Systems Technician, Network Systems Administrator, and Integrated Shipboard Network System (ISNS) Administrator. He earned multiple warfare qualifications, including Air, Surface, and Information Warfare, as well as the Master Training Specialist designation. A highly decorated leader and instructor, he trained hundreds of Sailors and received numerous awards, including the Navy and Marine Corps Commendation Medal and seven Navy Achievement Medals. In 2019, he co-founded the San Diego office of DoD Training Center, where he has trained over 672 students in IT and Cybersecurity, empowering professionals to excel in the ever-evolving tech industry.
+        - heading "Distinction" [level=1] [ref=e162]
+        - paragraph [ref=e166]: Raymond’s instructional approach blends hands-on learning with real-world experience to create an engaging and effective training environment. As a Certified Technical Trainer, he reinforces key concepts by drawing from real-world scenarios from his military career, helping students connect theory to practice. He breaks down complex information into digestible segments using familiar terminology, ensuring accessibility for all learners. His ability to relate concepts, map ideas, and engage directly with students allows him to deliver highly technical content tailored to diverse learning styles.
+        - paragraph [ref=e170]:
+          - strong [ref=e171]: Find out why DoDTC is the nation’s leading compliance-focused certifications training program.
+    - generic [ref=e184]:
+      - heading "Ready to Start Your Journey?" [level=1] [ref=e188]:
+        - text: Ready to
+        - emphasis [ref=e189]: Start
+        - text: Your Journey?
+      - paragraph [ref=e193]: Join thousands of students who have successfully launched their careers with us.
+      - link "Enroll Now" [ref=e195] [cursor=pointer]:
+        - /url: https://dodtc.com/courses-list
+        - generic [ref=e197]: Enroll Now
+    - generic [ref=e208]:
+      - generic [ref=e210]:
+        - paragraph [ref=e219]: 5000+
+        - paragraph [ref=e223]: Number of Students certified
+      - generic [ref=e225]:
+        - paragraph [ref=e234]: 95%
+        - paragraph [ref=e238]: Certification Exam Pass Rate
+      - generic [ref=e240]:
+        - paragraph [ref=e249]: "2006"
+        - paragraph [ref=e253]: Year Established
+      - generic [ref=e255]:
+        - paragraph [ref=e264]: 5 Star
+        - paragraph [ref=e268]: Student Satisfaction Score
+    - generic [ref=e274]:
+      - heading "Our Clients" [level=2] [ref=e278]
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - img "Client 10" [ref=e285] [cursor=pointer]
+          - img "Client 9" [ref=e287] [cursor=pointer]
+          - img "Client 1" [ref=e289] [cursor=pointer]
+          - img "Client 2" [ref=e291] [cursor=pointer]
+          - img "Client 3" [ref=e293] [cursor=pointer]
+          - img "Client 4" [ref=e295] [cursor=pointer]
+          - img "Client 5" [ref=e297] [cursor=pointer]
+          - img "Client 6" [ref=e299] [cursor=pointer]
+          - img "Client 7" [ref=e301] [cursor=pointer]
+          - img "Client 8" [ref=e303] [cursor=pointer]
+          - img "Client 9" [ref=e305] [cursor=pointer]
+          - img "Client 10" [ref=e307] [cursor=pointer]
+          - img "Client 1" [ref=e309] [cursor=pointer]
+          - img "Client 2" [ref=e311] [cursor=pointer]
+        - button "Prev" [ref=e312] [cursor=pointer]:
+          - img "Prev" [ref=e313]
+        - button "Next" [ref=e314] [cursor=pointer]:
+          - img "Next" [ref=e315]
+    - generic [ref=e317]:
+      - generic [ref=e319]:
+        - generic [ref=e321]:
+          - link "https://dodtc.com" [ref=e325] [cursor=pointer]:
+            - /url: https://dodtc.com
+          - paragraph [ref=e330]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+          - generic [ref=e333]:
+            - link "Facebook" [ref=e334] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61571459169535
+              - img "social media icon" [ref=e335]
+            - link "LinkedIn" [ref=e336] [cursor=pointer]:
+              - /url: https://linkedin.com/company/dodtrainingcenter/
+              - img "social media icon" [ref=e337]
+            - link "Instagram" [ref=e338] [cursor=pointer]:
+              - /url: https://www.instagram.com/dodtraining/
+              - img "social media icon" [ref=e339]
+        - generic [ref=e341]:
+          - heading "Quick Links" [level=1] [ref=e345]
+          - generic [ref=e348]:
+            - paragraph [ref=e349]:
+              - link "Courses" [ref=e350] [cursor=pointer]:
+                - /url: https://dodtc.com/courses-list
+            - paragraph [ref=e351]:
+              - link "About Us" [ref=e352] [cursor=pointer]:
+                - /url: https://dodtc.com/about-us
+            - paragraph [ref=e353]:
+              - link "Contact Us" [ref=e354] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+            - paragraph [ref=e355]:
+              - link "Privacy Policy" [ref=e356] [cursor=pointer]:
+                - /url: https://dodtc.com/privacy-policy
+              - link "Course Catalog" [ref=e357] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+            - paragraph [ref=e358]:
+              - link "Training Service List" [ref=e359] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+        - generic [ref=e361]:
+          - heading "Contact Info" [level=1] [ref=e365]
+          - generic [ref=e368]:
+            - paragraph [ref=e369]:
+              - strong [ref=e370]: EMAIL
+            - paragraph [ref=e371]:
+              - link "info@dodtc.com" [ref=e372] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+          - generic [ref=e375]:
+            - paragraph [ref=e376]:
+              - strong [ref=e377]: PHONE NUMBER
+            - paragraph [ref=e378]: "Main Line/East Coast: (540) 907-2049"
+            - paragraph [ref=e379]:
+              - text: "West Coast:"
+              - link "858-215-6174" [ref=e380] [cursor=pointer]:
+                - /url: tel:8582156174
+          - generic [ref=e383]:
+            - paragraph [ref=e384]:
+              - strong [ref=e385]: HEADQUARTERS
+            - paragraph [ref=e386]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+      - paragraph [ref=e394]:
+        - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+        - link "Digital Agency" [ref=e395] [cursor=pointer]:
+          - /url: https://www.mitash.com.au
+        - strong [ref=e396]: MITASH

@@ -1,0 +1,153 @@
+[
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-security",
+    "slug": "comptia-security",
+    "title": "CompTIA Security+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-cloud",
+    "slug": "comptia-cloud",
+    "title": "CompTIA Cloud+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-cysa-bootcamp",
+    "slug": "comptia-cysa-bootcamp",
+    "title": "CompTIA CySA+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-casp",
+    "slug": "comptia-casp",
+    "title": "CompTIA CASP+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-network",
+    "slug": "comptia-network",
+    "title": "CompTIA Network+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-pentest-bootcamp",
+    "slug": "comptia-pentest-bootcamp",
+    "title": "CompTIA PenTest+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/-isc-cissp",
+    "slug": "-isc-cissp",
+    "title": "(ISC)² CISSP"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/cisco-ccna-bootcamp",
+    "slug": "cisco-ccna-bootcamp",
+    "title": "CISCO CCNA"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/ec-council-chfi-bootcamp",
+    "slug": "ec-council-chfi-bootcamp",
+    "title": "EC Council CEH"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/isaca-cism",
+    "slug": "isaca-cism",
+    "title": "ISACA CISM"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/pmi-pmp-bootcamp",
+    "slug": "pmi-pmp-bootcamp",
+    "title": "PMI PMP"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/aws",
+    "slug": "aws",
+    "title": "AWS AWS Architecture +"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/cisco-ccnp",
+    "slug": "cisco-ccnp",
+    "title": "CISCO CCNP"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/ec-council-cnd",
+    "slug": "ec-council-cnd",
+    "title": "EC Council CND"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/ec-council-cciso",
+    "slug": "ec-council-cciso",
+    "title": "EC Council CCISO"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/isaca-cisa",
+    "slug": "isaca-cisa",
+    "title": "ISACA CISA"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/isc2-sscp",
+    "slug": "isc2-sscp",
+    "title": "ISC2 SSCP+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/isc2-cc",
+    "slug": "isc2-cc",
+    "title": "ISC2 CC+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/isc2-ccsp",
+    "slug": "isc2-ccsp",
+    "title": "ISC2 CCSP"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/isc2-cgrc",
+    "slug": "isc2-cgrc",
+    "title": "ISC2 CGRC"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-project",
+    "slug": "comptia-project",
+    "title": "CompTIA Project+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-server",
+    "slug": "comptia-server",
+    "title": "CompTIA Server+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-linux",
+    "slug": "comptia-linux",
+    "title": "CompTIA Linux+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-it-fundamentals",
+    "slug": "comptia-it-fundamentals",
+    "title": "CompTIA ITF+"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-securityx/",
+    "slug": "comptia-securityx",
+    "title": "CompTIA Security X"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/ec-council-ceh/",
+    "slug": "ec-council-ceh",
+    "title": "EC Council CEH"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-a-plus-core-two",
+    "slug": "comptia-a-plus-core-two",
+    "title": "CompTIA A+ Core 2",
+    "price": "$2295.00",
+    "imgSrc": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_800/u_https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/676405cb46935109d24ef717.jpeg"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-a-core-1-core-2",
+    "slug": "comptia-a-core-1-core-2",
+    "title": "CompTIA A+ (Core 1 & 2) Certification",
+    "price": "$2295.00",
+    "imgSrc": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_800/u_https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/676405cb46935109d24ef717.jpeg"
+  },
+  {
+    "href": "https://dodtc.com/product-details/product/comptia-a-core-1",
+    "slug": "comptia-a-core-1",
+    "title": "CompTIA A+ Core 1",
+    "price": "$2295.00",
+    "imgSrc": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_800/u_https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/676405cb46935109d24ef717.jpeg"
+  }
+]

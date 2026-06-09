@@ -1,0 +1,30 @@
+{
+  "navLinks": [],
+  "platform": {
+    "wordpress": false,
+    "scripts": [
+      "https://www.gstatic.com/recaptcha/releases/ne1iDVwClkE7nKD3uA9Vqsvl/recaptcha__en.js",
+      "https://www.googletagmanager.com/gtag/js?id=G-FPRDG2CCS9&cx=c&gtm=4e6631h2",
+      "https://www.googletagmanager.com/gtm.js?id=GTM-PQ2LNKPF",
+      "https://stcdn.leadconnectorhq.com/libphonenumber/1.12.41/libphonenumber-js.min.js",
+      "https://stcdn.leadconnectorhq.com/intl-tel-input/17.0.12/js/utils.min.js"
+    ]
+  },
+  "sections": [
+    "top-bar fullSection noBorder radius0 none c-section c-wrapper section-DDy3InZw6Z desktop-only",
+    "wideSection noBorder radius0 none c-section c-wrapper section-DIxbdaj2eK",
+    "fullSection none borderBottom radius0 none c-section c-wrapper section-z7lXVaRlfG desktop-only mobile-only",
+    "fullSection noBorder radius0 none c-section c-wrapper section-1Lo0Mk8EvY",
+    "fullSection noBorder radius0 none c-section c-wrapper section-zffP04j-8a",
+    "fullSection noBorder radius0 none c-section c-wrapper section-g1nfo22rd5",
+    "left-section",
+    "fullSection none noBorder radius0 none c-section c-wrapper section-BvAoR8wE-K",
+    "bg full-center bg-section-BvAoR8wE-K none",
+    "fullSection noBorder radius0 none c-section c-wrapper section-ww_kKEXEm5 desktop-only mobile-only",
+    "bg full-center bg-section-ww_kKEXEm5 none",
+    "cool-sec fullSection noBorder radius0 none c-section c-wrapper section-OpJywj3Jdh",
+    "partner-sec fullSection noBorder radius0 none c-section c-wrapper section-mrG0e7jUrq",
+    "fullSection noBorder radius0 none c-section c-wrapper section-GnhL3l9hhM",
+    "bg full-center bg-section-GnhL3l9hhM none"
+  ]
+}

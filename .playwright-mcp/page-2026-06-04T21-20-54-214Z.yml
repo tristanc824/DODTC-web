@@ -1,0 +1,280 @@
+- generic [ref=e2]:
+  - alert [ref=e3]: EC Council CEH
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - paragraph [ref=e9]:
+        - text: We use cookies to improve your experience on our site. By using our site, you consent to the use of cookies. Rejecting cookies will prevent non-essential cookies from loading.
+        - link "Learn more" [ref=e10] [cursor=pointer]:
+          - /url: https://dodtc.com/privacy-policy
+      - generic [ref=e11]:
+        - button "Accept all" [ref=e12] [cursor=pointer]
+        - button "Accept essential" [ref=e13] [cursor=pointer]
+    - generic: 
+    - generic [ref=e15]:
+      - generic [ref=e21]:
+        - list [ref=e25]:
+          - listitem [ref=e26]:
+            - paragraph [ref=e27]:
+              - link "Training Center Locations" [ref=e28] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+        - list [ref=e32]:
+          - listitem [ref=e33]:
+            - paragraph [ref=e34]:
+              - 'link "Head Quarters : (540) 907-2049" [ref=e35] [cursor=pointer]':
+                - /url: tel:5409072049
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - paragraph [ref=e41]:
+              - link "info@dodtc.com" [ref=e42] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+      - text: 
+      - generic [ref=e50]:
+        - link "https://dodtc.com" [ref=e55] [cursor=pointer]:
+          - /url: https://dodtc.com
+          - img "DoD_Training _Center" [ref=e57]
+        - list [ref=e58]:
+          - listitem [ref=e59]:
+            - link "Courses" [ref=e60] [cursor=pointer]:
+              - /url: https://dodtc.com/courses-list
+              - generic [ref=e61]:
+                - text: Courses
+                - button "Toggle submenu" [ref=e62]: 
+          - listitem [ref=e63]:
+            - link "Contact Us" [ref=e64] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+              - generic [ref=e65]: Contact Us
+          - listitem [ref=e66]:
+            - button "More " [ref=e67] [cursor=pointer]:
+              - text: More
+              - generic [ref=e68]: 
+          - listitem [ref=e69]:
+            - link "Login" [ref=e70] [cursor=pointer]:
+              - /url: https://lms.dodtc.com
+              - generic [ref=e71]: Login
+          - listitem [ref=e72]:
+            - button [ref=e74] [cursor=pointer]:
+              - img [ref=e75]
+          - listitem [ref=e77]:
+            - button "Shopping cart" [ref=e80] [cursor=pointer]:
+              - img [ref=e81]
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - img "EC Council CEH" [ref=e95]
+              - button "Add to wishlist" [ref=e96] [cursor=pointer]:
+                - img [ref=e97]
+            - img "EC Council CEH – Image 1" [ref=e100] [cursor=pointer]
+          - generic [ref=e101]:
+            - paragraph [ref=e102]: EC Council CEH
+            - paragraph [ref=e104]: Currently unavailable
+            - generic [ref=e106]:
+              - paragraph [ref=e107]: Quantity
+              - generic:
+                - button "Decrease quantity"
+                - textbox "Quantity": "1"
+                - button "Increase quantity" [disabled]
+            - generic [ref=e109]:
+              - button "Add to Cart" [disabled] [ref=e110]
+              - button "Buy now" [disabled] [ref=e111]
+            - generic [ref=e112]:
+              - paragraph [ref=e113]:
+                - strong [ref=e114]: Overview
+              - paragraph [ref=e115]: The EC-Council Certified Ethical Hacker (CEH) certification is a pivotal credential for professionals in the ethical hacking domain. Our intensive bootcamp is meticulously designed to provide you with in-depth training and hands-on experience. By the end of the course, you will be thoroughly versed in the cybersecurity field and well-prepared for certification success.
+              - paragraph [ref=e116]:
+                - strong [ref=e117]: DoDTC Bootcamp to the Rescue
+              - paragraph [ref=e118]: Our 37.5-hour, 5-day bootcamp includes practical labs, in-depth lectures, and practice exams.
+              - paragraph [ref=e119]:
+                - strong [ref=e120]: "The curriculum covers:"
+              - list [ref=e121]:
+                - listitem [ref=e122]:
+                  - paragraph [ref=e123]: Ethical hacking fundamentals
+                - listitem [ref=e124]:
+                  - paragraph [ref=e125]: Penetration testing techniques
+                - listitem [ref=e126]:
+                  - paragraph [ref=e127]: Network and system vulnerabilities
+                - listitem [ref=e128]:
+                  - paragraph [ref=e129]: Risk assessment and mitigation
+                - listitem [ref=e130]:
+                  - paragraph [ref=e131]: Cryptography
+              - paragraph [ref=e132]:
+                - strong [ref=e133]: Key Benefits
+              - list [ref=e134]:
+                - listitem [ref=e135]:
+                  - paragraph [ref=e136]: Achieve proficiency in ethical hacking and penetration testing
+                - listitem [ref=e137]:
+                  - paragraph [ref=e138]: Learn techniques for identifying and mitigating vulnerabilities
+                - listitem [ref=e139]:
+                  - paragraph [ref=e140]: Build confidence in ability to protect and defend against cyber threats
+                - listitem [ref=e141]:
+                  - paragraph [ref=e142]: Prepare with hands-on labs and practice quizzes
+              - paragraph [ref=e143]:
+                - strong [ref=e144]: Features
+              - list [ref=e145]:
+                - listitem [ref=e146]:
+                  - paragraph [ref=e147]: Expert-led sessions and real-world examples
+                - listitem [ref=e148]:
+                  - paragraph [ref=e149]: Limited class size for personalized instruction
+                - listitem [ref=e150]:
+                  - paragraph [ref=e151]: Flexible scheduling options
+                - listitem [ref=e152]:
+                  - paragraph [ref=e153]: Custom Training Schedule
+              - paragraph [ref=e154]: Flexible options available for private and evening classes. Contact us to customize your training.
+            - button "Toggle description" [ref=e155] [cursor=pointer]: Show More
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - heading "You may also like" [level=2] [ref=e158]
+            - generic [ref=e161]:
+              - generic [ref=e162]:
+                - button "Add to wishlist" [ref=e163] [cursor=pointer]:
+                  - img [ref=e164]
+                - link "EC Council CHFI EC Council CHFI Currently unavailable" [ref=e166] [cursor=pointer]:
+                  - /url: https://dodtc.com/product-details/product/ec-council-chfi-bootcamp
+                  - generic [ref=e167]:
+                    - img "EC Council CHFI" [ref=e169]
+                    - paragraph [ref=e170]: EC Council CHFI
+                    - generic [ref=e171]: Currently unavailable
+              - generic [ref=e172]:
+                - button "Add to wishlist" [ref=e173] [cursor=pointer]:
+                  - img [ref=e174]
+                - link "EC Council CND + EC Council CND + Currently unavailable" [ref=e176] [cursor=pointer]:
+                  - /url: https://dodtc.com/product-details/product/ec-council-cnd
+                  - generic [ref=e177]:
+                    - img "EC Council CND +" [ref=e179]
+                    - paragraph [ref=e180]: EC Council CND +
+                    - generic [ref=e181]: Currently unavailable
+              - generic [ref=e182]:
+                - button "Add to wishlist" [ref=e183] [cursor=pointer]:
+                  - img [ref=e184]
+                - link "EC Council CCISO + EC Council CCISO + Currently unavailable" [ref=e186] [cursor=pointer]:
+                  - /url: https://dodtc.com/product-details/product/ec-council-cciso
+                  - generic [ref=e187]:
+                    - img "EC Council CCISO +" [ref=e189]
+                    - paragraph [ref=e190]: EC Council CCISO +
+                    - generic [ref=e191]: Currently unavailable
+          - generic [ref=e192]:
+            - heading "Customer Reviews" [level=2] [ref=e193]
+            - generic [ref=e194]:
+              - generic [ref=e196]:
+                - heading "Average Ratings" [level=3] [ref=e197]
+                - generic [ref=e198]: 0/5
+                - generic [ref=e200]:
+                  - img [ref=e202]
+                  - img [ref=e207]
+                  - img [ref=e212]
+                  - img [ref=e217]
+                  - img [ref=e222]
+                - paragraph [ref=e226]: 0 reviews
+                - generic [ref=e227]:
+                  - generic [ref=e228]:
+                    - text: "5"
+                    - img [ref=e229]
+                  - generic [ref=e234]: 0%
+                - generic [ref=e235]:
+                  - generic [ref=e236]:
+                    - text: "4"
+                    - img [ref=e237]
+                  - generic [ref=e242]: 0%
+                - generic [ref=e243]:
+                  - generic [ref=e244]:
+                    - text: "3"
+                    - img [ref=e245]
+                  - generic [ref=e250]: 0%
+                - generic [ref=e251]:
+                  - generic [ref=e252]:
+                    - text: "2"
+                    - img [ref=e253]
+                  - generic [ref=e258]: 0%
+                - generic [ref=e259]:
+                  - generic [ref=e260]:
+                    - text: "1"
+                    - img [ref=e261]
+                  - generic [ref=e266]: 0%
+              - generic [ref=e268]:
+                - img "Rating star" [ref=e269]
+                - heading "Write a review" [level=2] [ref=e270]
+                - paragraph [ref=e271]: Be the first one to review this product
+                - button "Write a review" [ref=e272] [cursor=pointer]
+      - generic [ref=e278]:
+        - heading "Our Clients" [level=2] [ref=e282]
+        - generic [ref=e286]:
+          - generic [ref=e287]:
+            - img "Client 10" [ref=e289] [cursor=pointer]
+            - img "Client 9" [ref=e291] [cursor=pointer]
+            - img "Client 1" [ref=e293] [cursor=pointer]
+            - img "Client 2" [ref=e295] [cursor=pointer]
+            - img "Client 3" [ref=e297] [cursor=pointer]
+            - img "Client 4" [ref=e299] [cursor=pointer]
+            - img "Client 5" [ref=e301] [cursor=pointer]
+            - img "Client 6" [ref=e303] [cursor=pointer]
+            - img "Client 7" [ref=e305] [cursor=pointer]
+            - img "Client 8" [ref=e307] [cursor=pointer]
+            - img "Client 9" [ref=e309] [cursor=pointer]
+            - img "Client 10" [ref=e311] [cursor=pointer]
+            - img "Client 1" [ref=e313] [cursor=pointer]
+            - img "Client 2" [ref=e315] [cursor=pointer]
+          - button "Prev" [ref=e316] [cursor=pointer]:
+            - img "Prev" [ref=e317]
+          - button "Next" [ref=e318] [cursor=pointer]:
+            - img "Next" [ref=e319]
+      - generic [ref=e321]:
+        - generic [ref=e323]:
+          - generic [ref=e325]:
+            - link "https://dodtc.com" [ref=e329] [cursor=pointer]:
+              - /url: https://dodtc.com
+            - paragraph [ref=e334]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+            - generic [ref=e337]:
+              - link "Facebook" [ref=e338] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61571459169535
+                - img "social media icon" [ref=e339]
+              - link "LinkedIn" [ref=e340] [cursor=pointer]:
+                - /url: https://linkedin.com/company/dodtrainingcenter/
+                - img "social media icon" [ref=e341]
+              - link "Instagram" [ref=e342] [cursor=pointer]:
+                - /url: https://www.instagram.com/dodtraining/
+                - img "social media icon" [ref=e343]
+          - generic [ref=e345]:
+            - heading "Quick Links" [level=1] [ref=e349]
+            - generic [ref=e352]:
+              - paragraph [ref=e353]:
+                - link "Courses" [ref=e354] [cursor=pointer]:
+                  - /url: https://dodtc.com/courses-list
+              - paragraph [ref=e355]:
+                - link "About Us" [ref=e356] [cursor=pointer]:
+                  - /url: https://dodtc.com/about-us
+              - paragraph [ref=e357]:
+                - link "Contact Us" [ref=e358] [cursor=pointer]:
+                  - /url: https://dodtc.com/contact-us-new
+              - paragraph [ref=e359]:
+                - link "Privacy Policy" [ref=e360] [cursor=pointer]:
+                  - /url: https://dodtc.com/privacy-policy
+                - link "Course Catalog" [ref=e361] [cursor=pointer]:
+                  - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+              - paragraph [ref=e362]:
+                - link "Training Service List" [ref=e363] [cursor=pointer]:
+                  - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+          - generic [ref=e365]:
+            - heading "Contact Info" [level=1] [ref=e369]
+            - generic [ref=e372]:
+              - paragraph [ref=e373]:
+                - strong [ref=e374]: EMAIL
+              - paragraph [ref=e375]:
+                - link "info@dodtc.com" [ref=e376] [cursor=pointer]:
+                  - /url: mailto:info@dodtc.com
+            - generic [ref=e379]:
+              - paragraph [ref=e380]:
+                - strong [ref=e381]: PHONE NUMBER
+              - paragraph [ref=e382]: "Main Line/East Coast: (540) 907-2049"
+              - paragraph [ref=e383]:
+                - text: "West Coast:"
+                - link "858-215-6174" [ref=e384] [cursor=pointer]:
+                  - /url: tel:8582156174
+            - generic [ref=e387]:
+              - paragraph [ref=e388]:
+                - strong [ref=e389]: HEADQUARTERS
+              - paragraph [ref=e390]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+        - paragraph [ref=e398]:
+          - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+          - link "Digital Agency" [ref=e399] [cursor=pointer]:
+            - /url: https://www.mitash.com.au
+          - strong [ref=e400]: MITASH

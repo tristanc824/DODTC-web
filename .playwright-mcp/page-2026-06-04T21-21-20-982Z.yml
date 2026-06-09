@@ -1,0 +1,209 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - paragraph [ref=e8]:
+      - text: We use cookies to improve your experience on our site. By using our site, you consent to the use of cookies. Rejecting cookies will prevent non-essential cookies from loading.
+      - link "Learn more" [ref=e9] [cursor=pointer]:
+        - /url: https://dodtc.com/privacy-policy
+    - generic [ref=e10]:
+      - button "Accept all" [ref=e11] [cursor=pointer]
+      - button "Accept essential" [ref=e12] [cursor=pointer]
+  - generic: 
+  - generic [ref=e14]:
+    - generic [ref=e20]:
+      - list [ref=e24]:
+        - listitem [ref=e25]:
+          - paragraph [ref=e26]:
+            - link "Training Center Locations" [ref=e27] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - paragraph [ref=e33]:
+            - 'link "Head Quarters : (540) 907-2049" [ref=e34] [cursor=pointer]':
+              - /url: tel:5409072049
+      - list [ref=e38]:
+        - listitem [ref=e39]:
+          - paragraph [ref=e40]:
+            - link "info@dodtc.com" [ref=e41] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+    - text: 
+    - generic [ref=e49]:
+      - link "https://dodtc.com" [ref=e54] [cursor=pointer]:
+        - /url: https://dodtc.com
+        - img "DoD_Training _Center" [ref=e56]
+      - list [ref=e57]:
+        - listitem [ref=e58]:
+          - link "Courses" [ref=e59] [cursor=pointer]:
+            - /url: https://dodtc.com/courses-list
+            - generic [ref=e60]:
+              - text: Courses
+              - button "Toggle submenu" [ref=e61]: 
+        - listitem [ref=e62]:
+          - link "Contact Us" [ref=e63] [cursor=pointer]:
+            - /url: https://dodtc.com/contact-us-new
+            - generic [ref=e64]: Contact Us
+        - listitem [ref=e65]:
+          - button "More " [ref=e66] [cursor=pointer]:
+            - text: More
+            - generic [ref=e67]: 
+        - listitem [ref=e68]:
+          - link "Login" [ref=e69] [cursor=pointer]:
+            - /url: https://lms.dodtc.com
+            - generic [ref=e70]: Login
+        - listitem [ref=e71]:
+          - button [ref=e73] [cursor=pointer]:
+            - img [ref=e74]
+        - listitem [ref=e76]:
+          - button "Shopping cart" [ref=e79] [cursor=pointer]:
+            - img [ref=e80]
+    - generic [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - img "ISC2 CISSP" [ref=e94]
+            - button "Add to wishlist" [ref=e95] [cursor=pointer]:
+              - img [ref=e96]
+          - img "ISC2 CISSP – Image 1" [ref=e99] [cursor=pointer]
+        - generic [ref=e100]:
+          - paragraph [ref=e101]: ISC2 CISSP
+          - paragraph [ref=e103]: Currently unavailable
+          - generic [ref=e105]:
+            - paragraph [ref=e106]: Quantity
+            - generic:
+              - button "Decrease quantity"
+              - textbox "Quantity": "1"
+              - button "Increase quantity"
+          - generic [ref=e108]:
+            - button "Add to Cart" [disabled] [ref=e109]
+            - button "Buy now" [disabled] [ref=e110]
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - heading "You may also like" [level=2] [ref=e113]
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - button "Add to wishlist" [ref=e118] [cursor=pointer]:
+                - img [ref=e119]
+              - link "ISC2 SSCP + ISC2 SSCP + Currently unavailable" [ref=e121] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/isc2-sscp
+                - generic [ref=e122]:
+                  - img "ISC2 SSCP +" [ref=e124]
+                  - paragraph [ref=e125]: ISC2 SSCP +
+                  - generic [ref=e126]: Currently unavailable
+            - generic [ref=e127]:
+              - button "Add to wishlist" [ref=e128] [cursor=pointer]:
+                - img [ref=e129]
+              - link "ISC2 CC + ISC2 CC + Currently unavailable" [ref=e131] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/isc2-cc
+                - generic [ref=e132]:
+                  - img "ISC2 CC +" [ref=e134]
+                  - paragraph [ref=e135]: ISC2 CC +
+                  - generic [ref=e136]: Currently unavailable
+            - generic [ref=e137]:
+              - button "Add to wishlist" [ref=e138] [cursor=pointer]:
+                - img [ref=e139]
+              - link "ISC2 CCSP + ISC2 CCSP + Currently unavailable" [ref=e141] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/isc2-ccsp
+                - generic [ref=e142]:
+                  - img "ISC2 CCSP +" [ref=e144]
+                  - paragraph [ref=e145]: ISC2 CCSP +
+                  - generic [ref=e146]: Currently unavailable
+        - generic [ref=e147]:
+          - heading "Customer Reviews" [level=2] [ref=e148]
+          - generic [ref=e149]:
+            - generic [ref=e151]:
+              - heading "Average Ratings" [level=3] [ref=e152]
+              - generic [ref=e153]: 0/5
+              - generic [ref=e155]:
+                - img [ref=e157]
+                - img [ref=e162]
+                - img [ref=e167]
+                - img [ref=e172]
+                - img [ref=e177]
+              - paragraph [ref=e181]: 0 reviews
+            - generic [ref=e183]:
+              - img "Rating star" [ref=e184]
+              - heading "Write a review" [level=2] [ref=e185]
+              - paragraph [ref=e186]: Be the first one to review this product
+              - button "Write a review" [ref=e187] [cursor=pointer]
+    - generic [ref=e193]:
+      - heading "Our Clients" [level=2] [ref=e197]
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - img "Client 10" [ref=e204] [cursor=pointer]
+          - img "Client 9" [ref=e206] [cursor=pointer]
+          - img "Client 1" [ref=e208] [cursor=pointer]
+          - img "Client 2" [ref=e210] [cursor=pointer]
+          - img "Client 3" [ref=e212] [cursor=pointer]
+          - img "Client 4" [ref=e214] [cursor=pointer]
+          - img "Client 5" [ref=e216] [cursor=pointer]
+          - img "Client 6" [ref=e218] [cursor=pointer]
+          - img "Client 7" [ref=e220] [cursor=pointer]
+          - img "Client 8" [ref=e222] [cursor=pointer]
+          - img "Client 9" [ref=e224] [cursor=pointer]
+          - img "Client 10" [ref=e226] [cursor=pointer]
+          - img "Client 1" [ref=e228] [cursor=pointer]
+          - img "Client 2" [ref=e230] [cursor=pointer]
+        - button "Prev" [ref=e231] [cursor=pointer]:
+          - img "Prev" [ref=e232]
+        - button "Next" [ref=e233] [cursor=pointer]:
+          - img "Next" [ref=e234]
+    - generic [ref=e236]:
+      - generic [ref=e238]:
+        - generic [ref=e240]:
+          - link "https://dodtc.com" [ref=e244] [cursor=pointer]:
+            - /url: https://dodtc.com
+          - paragraph [ref=e249]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+          - generic [ref=e252]:
+            - link "Facebook" [ref=e253] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61571459169535
+              - img "social media icon" [ref=e254]
+            - link "LinkedIn" [ref=e255] [cursor=pointer]:
+              - /url: https://linkedin.com/company/dodtrainingcenter/
+              - img "social media icon" [ref=e256]
+            - link "Instagram" [ref=e257] [cursor=pointer]:
+              - /url: https://www.instagram.com/dodtraining/
+              - img "social media icon" [ref=e258]
+        - generic [ref=e260]:
+          - heading "Quick Links" [level=1] [ref=e264]
+          - generic [ref=e267]:
+            - paragraph [ref=e268]:
+              - link "Courses" [ref=e269] [cursor=pointer]:
+                - /url: https://dodtc.com/courses-list
+            - paragraph [ref=e270]:
+              - link "About Us" [ref=e271] [cursor=pointer]:
+                - /url: https://dodtc.com/about-us
+            - paragraph [ref=e272]:
+              - link "Contact Us" [ref=e273] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+            - paragraph [ref=e274]:
+              - link "Privacy Policy" [ref=e275] [cursor=pointer]:
+                - /url: https://dodtc.com/privacy-policy
+              - link "Course Catalog" [ref=e276] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+            - paragraph [ref=e277]:
+              - link "Training Service List" [ref=e278] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+        - generic [ref=e280]:
+          - heading "Contact Info" [level=1] [ref=e284]
+          - generic [ref=e287]:
+            - paragraph [ref=e288]:
+              - strong [ref=e289]: EMAIL
+            - paragraph [ref=e290]:
+              - link "info@dodtc.com" [ref=e291] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+          - generic [ref=e294]:
+            - paragraph [ref=e295]:
+              - strong [ref=e296]: PHONE NUMBER
+            - paragraph [ref=e297]: "Main Line/East Coast: (540) 907-2049"
+            - paragraph [ref=e298]:
+              - text: "West Coast:"
+              - link "858-215-6174" [ref=e299] [cursor=pointer]:
+                - /url: tel:8582156174
+          - generic [ref=e302]:
+            - paragraph [ref=e303]:
+              - strong [ref=e304]: HEADQUARTERS
+            - paragraph [ref=e305]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+      - paragraph [ref=e313]:
+        - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+        - link "Digital Agency" [ref=e314] [cursor=pointer]:
+          - /url: https://www.mitash.com.au
+        - strong [ref=e315]: MITASH

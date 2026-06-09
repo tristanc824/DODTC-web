@@ -1,0 +1,155 @@
+- generic [ref=e5]:
+  - generic: 
+  - generic [ref=e7]:
+    - generic [ref=e13]:
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - paragraph [ref=e19]:
+            - link "Training Center Locations" [ref=e20] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+      - list [ref=e24]:
+        - listitem [ref=e25]:
+          - paragraph [ref=e26]:
+            - 'link "Head Quarters : (540) 907-2049" [ref=e27] [cursor=pointer]':
+              - /url: tel:5409072049
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - paragraph [ref=e33]:
+            - link "info@dodtc.com" [ref=e34] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+    - text: 
+    - generic [ref=e42]:
+      - link "https://dodtc.com" [ref=e47] [cursor=pointer]:
+        - /url: https://dodtc.com
+        - img "DoD_Training _Center" [ref=e49]
+      - list [ref=e50]:
+        - listitem [ref=e51]:
+          - link "Courses" [ref=e52] [cursor=pointer]:
+            - /url: https://dodtc.com/courses-list
+            - generic [ref=e53]:
+              - text: Courses
+              - button "Toggle submenu" [ref=e54]: 
+        - listitem [ref=e55]:
+          - link "Contact Us" [ref=e56] [cursor=pointer]:
+            - /url: https://dodtc.com/contact-us-new
+            - generic [ref=e57]: Contact Us
+        - listitem [ref=e58]:
+          - button "More " [ref=e59] [cursor=pointer]:
+            - text: More
+            - generic [ref=e60]: 
+        - listitem [ref=e61]:
+          - link "Login" [ref=e62] [cursor=pointer]:
+            - /url: https://lms.dodtc.com
+            - generic [ref=e63]: Login
+        - listitem [ref=e64]:
+          - button [ref=e66] [cursor=pointer]:
+            - img [ref=e67]
+        - listitem [ref=e69]:
+          - button "Shopping cart" [ref=e72] [cursor=pointer]:
+            - img [ref=e73]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - img "No Products" [ref=e85]
+        - paragraph [ref=e86]: 404 Page Not Found
+        - paragraph [ref=e87]: We're sorry! The item you're looking for is not available at the moment
+      - generic [ref=e89]:
+        - heading "Customer Reviews" [level=2] [ref=e90]
+        - generic [ref=e91]:
+          - generic [ref=e93]:
+            - heading "Average Ratings" [level=3] [ref=e94]
+            - generic [ref=e95]: /5
+            - generic [ref=e97]:
+              - img [ref=e99]
+              - img [ref=e104]
+              - img [ref=e109]
+              - img [ref=e114]
+              - img [ref=e119]
+            - paragraph [ref=e123]: 0 reviews
+          - generic [ref=e125]:
+            - img "Rating star" [ref=e126]
+            - heading "Write a review" [level=2] [ref=e127]
+            - paragraph [ref=e128]: Be the first one to review this product
+            - button "Write a review" [ref=e129] [cursor=pointer]
+    - generic [ref=e135]:
+      - heading "Our Clients" [level=2] [ref=e139]
+      - generic [ref=e143]:
+        - generic [ref=e144]:
+          - img "Client 10" [ref=e146] [cursor=pointer]
+          - img "Client 9" [ref=e148] [cursor=pointer]
+          - img "Client 1" [ref=e150] [cursor=pointer]
+          - img "Client 2" [ref=e152] [cursor=pointer]
+          - img "Client 3" [ref=e154] [cursor=pointer]
+          - img "Client 4" [ref=e156] [cursor=pointer]
+          - img "Client 5" [ref=e158] [cursor=pointer]
+          - img "Client 6" [ref=e160] [cursor=pointer]
+          - img "Client 7" [ref=e162] [cursor=pointer]
+          - img "Client 8" [ref=e164] [cursor=pointer]
+          - img "Client 9" [ref=e166] [cursor=pointer]
+          - img "Client 10" [ref=e168] [cursor=pointer]
+          - img "Client 1" [ref=e170] [cursor=pointer]
+          - img "Client 2" [ref=e172] [cursor=pointer]
+        - button "Prev" [ref=e173] [cursor=pointer]:
+          - img "Prev" [ref=e174]
+        - button "Next" [ref=e175] [cursor=pointer]:
+          - img "Next" [ref=e176]
+    - generic [ref=e178]:
+      - generic [ref=e180]:
+        - generic [ref=e182]:
+          - link "https://dodtc.com" [ref=e186] [cursor=pointer]:
+            - /url: https://dodtc.com
+          - paragraph [ref=e191]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+          - generic [ref=e194]:
+            - link "Facebook" [ref=e195] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61571459169535
+              - img "social media icon" [ref=e196]
+            - link "LinkedIn" [ref=e197] [cursor=pointer]:
+              - /url: https://linkedin.com/company/dodtrainingcenter/
+              - img "social media icon" [ref=e198]
+            - link "Instagram" [ref=e199] [cursor=pointer]:
+              - /url: https://www.instagram.com/dodtraining/
+              - img "social media icon" [ref=e200]
+        - generic [ref=e202]:
+          - heading "Quick Links" [level=1] [ref=e206]
+          - generic [ref=e209]:
+            - paragraph [ref=e210]:
+              - link "Courses" [ref=e211] [cursor=pointer]:
+                - /url: https://dodtc.com/courses-list
+            - paragraph [ref=e212]:
+              - link "About Us" [ref=e213] [cursor=pointer]:
+                - /url: https://dodtc.com/about-us
+            - paragraph [ref=e214]:
+              - link "Contact Us" [ref=e215] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+            - paragraph [ref=e216]:
+              - link "Privacy Policy" [ref=e217] [cursor=pointer]:
+                - /url: https://dodtc.com/privacy-policy
+              - link "Course Catalog" [ref=e218] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+            - paragraph [ref=e219]:
+              - link "Training Service List" [ref=e220] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+        - generic [ref=e222]:
+          - heading "Contact Info" [level=1] [ref=e226]
+          - generic [ref=e229]:
+            - paragraph [ref=e230]:
+              - strong [ref=e231]: EMAIL
+            - paragraph [ref=e232]:
+              - link "info@dodtc.com" [ref=e233] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+          - generic [ref=e236]:
+            - paragraph [ref=e237]:
+              - strong [ref=e238]: PHONE NUMBER
+            - paragraph [ref=e239]: "Main Line/East Coast: (540) 907-2049"
+            - paragraph [ref=e240]:
+              - text: "West Coast:"
+              - link "858-215-6174" [ref=e241] [cursor=pointer]:
+                - /url: tel:8582156174
+          - generic [ref=e244]:
+            - paragraph [ref=e245]:
+              - strong [ref=e246]: HEADQUARTERS
+            - paragraph [ref=e247]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+      - paragraph [ref=e255]:
+        - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+        - link "Digital Agency" [ref=e256] [cursor=pointer]:
+          - /url: https://www.mitash.com.au
+        - strong [ref=e257]: MITASH

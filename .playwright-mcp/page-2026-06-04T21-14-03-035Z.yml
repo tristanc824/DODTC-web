@@ -1,0 +1,258 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Training Center Locations
+      - generic [ref=e6]:
+        - 'link "Head Quarters: (540) 907-2049" [ref=e7] [cursor=pointer]':
+          - /url: tel:+15409072049
+        - link "info@dodtc.com" [ref=e8] [cursor=pointer]:
+          - /url: mailto:info@dodtc.com
+    - navigation [ref=e9]:
+      - generic [ref=e10]:
+        - link "DoD Training Center DoD Training Center" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "DoD Training Center" [ref=e12]
+          - generic [ref=e13]:
+            - text: DoD Training
+            - text: Center
+        - generic [ref=e14]:
+          - button "Courses" [ref=e16]:
+            - text: Courses
+            - img [ref=e17]
+          - link "Contact Us" [ref=e19] [cursor=pointer]:
+            - /url: /contact
+          - button "More" [ref=e21]:
+            - text: More
+            - img [ref=e22]
+          - link "Login" [ref=e24] [cursor=pointer]:
+            - /url: https://lms.dodtc.com
+  - main [ref=e25]:
+    - generic [ref=e30]:
+      - paragraph [ref=e31]: Targeted Cybersecurity Training and Certification
+      - heading "In-Depth Exam Preparation and Practical Training" [level=1] [ref=e32]
+      - paragraph [ref=e33]: Unlock your potential with our integrated exam preparation and hands-on training. Stay ahead in the ever-evolving digital landscape with our tailored programs.
+      - link "View Courses" [ref=e34] [cursor=pointer]:
+        - /url: /courses
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - heading "Upcoming Courses" [level=2] [ref=e38]
+        - link "View All Courses" [ref=e39] [cursor=pointer]:
+          - /url: /courses
+      - generic [ref=e40]:
+        - link "CompTIA Security+ CompTIA CompTIA Security+ Foundational cybersecurity certification covering threats, architecture, and cryptography. $2,495" [ref=e41] [cursor=pointer]:
+          - /url: /courses/comptia-security
+          - img "CompTIA Security+" [ref=e43]
+          - generic [ref=e44]:
+            - text: CompTIA
+            - heading "CompTIA Security+" [level=3] [ref=e45]
+            - paragraph [ref=e46]: Foundational cybersecurity certification covering threats, architecture, and cryptography.
+            - paragraph [ref=e47]: $2,495
+        - link "CompTIA Security X CompTIA CompTIA Security X Advanced security certification for professionals seeking deeper expertise. $2,595" [ref=e48] [cursor=pointer]:
+          - /url: /courses/comptia-securityx
+          - img "CompTIA Security X" [ref=e50]
+          - generic [ref=e51]:
+            - text: CompTIA
+            - heading "CompTIA Security X" [level=3] [ref=e52]
+            - paragraph [ref=e53]: Advanced security certification for professionals seeking deeper expertise.
+            - paragraph [ref=e54]: $2,595
+        - link "CompTIA CySA+ CompTIA CompTIA CySA+ Cybersecurity analyst certification focusing on threat detection and response. $2,495" [ref=e55] [cursor=pointer]:
+          - /url: /courses/comptia-cysa-bootcamp
+          - img "CompTIA CySA+" [ref=e57]
+          - generic [ref=e58]:
+            - text: CompTIA
+            - heading "CompTIA CySA+" [level=3] [ref=e59]
+            - paragraph [ref=e60]: Cybersecurity analyst certification focusing on threat detection and response.
+            - paragraph [ref=e61]: $2,495
+    - generic [ref=e64]:
+      - img "DoD Training Center instructors" [ref=e66]
+      - generic [ref=e68]:
+        - heading "Why Choose Us" [level=2] [ref=e69]
+        - generic [ref=e70]:
+          - generic [ref=e73]:
+            - heading "Government/Military Compliance" [level=3] [ref=e74]
+            - paragraph [ref=e75]: We specialize in delivering comprehensive cybersecurity training designed to meet DoDD 8140 compliance requirements.
+          - generic [ref=e78]:
+            - heading "Pearson Vue Mobile Testing Center" [level=3] [ref=e79]
+            - paragraph [ref=e80]: As a Certified Pearson Vue Mobile Testing Center, we offer the convenience of onsite testing at the conclusion of bootcamps.
+          - generic [ref=e83]:
+            - heading "Flexible and Convenient Learning Options" [level=3] [ref=e84]
+            - paragraph [ref=e85]: Enjoy flexible and convenient learning options that fit your busy schedule, including online and in-person classes.
+          - generic [ref=e88]:
+            - heading "Experienced and Qualified Instructors" [level=3] [ref=e89]
+            - paragraph [ref=e90]: Learn from experienced instructors who bring real-world expertise and insights to every lesson.
+    - generic [ref=e92]:
+      - heading "Advance Your Skills With Our Courses" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - link "CompTIA Security+ $2,495 CompTIA CompTIA Security+ Foundational cybersecurity certification covering threats, architecture, and cryptography." [ref=e95] [cursor=pointer]:
+          - /url: /courses/comptia-security
+          - generic [ref=e96]:
+            - img "CompTIA Security+" [ref=e97]
+            - generic [ref=e98]: $2,495
+          - generic [ref=e99]:
+            - text: CompTIA
+            - heading "CompTIA Security+" [level=3] [ref=e100]
+            - paragraph [ref=e101]: Foundational cybersecurity certification covering threats, architecture, and cryptography.
+        - link "CompTIA Security X $2,595 CompTIA CompTIA Security X Advanced security certification for professionals seeking deeper expertise." [ref=e102] [cursor=pointer]:
+          - /url: /courses/comptia-securityx
+          - generic [ref=e103]:
+            - img "CompTIA Security X" [ref=e104]
+            - generic [ref=e105]: $2,595
+          - generic [ref=e106]:
+            - text: CompTIA
+            - heading "CompTIA Security X" [level=3] [ref=e107]
+            - paragraph [ref=e108]: Advanced security certification for professionals seeking deeper expertise.
+        - link "EC Council CEH $2,595 EC Council EC Council CEH Certified Ethical Hacker — master offensive security techniques." [ref=e109] [cursor=pointer]:
+          - /url: /courses/ec-council-ceh
+          - generic [ref=e110]:
+            - img "EC Council CEH" [ref=e111]
+            - generic [ref=e112]: $2,595
+          - generic [ref=e113]:
+            - text: EC Council
+            - heading "EC Council CEH" [level=3] [ref=e114]
+            - paragraph [ref=e115]: Certified Ethical Hacker — master offensive security techniques.
+        - link "(ISC)² CISSP $2,995 ISC2 (ISC)² CISSP Gold standard security certification for experienced professionals." [ref=e116] [cursor=pointer]:
+          - /url: /courses/-isc-cissp
+          - generic [ref=e117]:
+            - img "(ISC)² CISSP" [ref=e118]
+            - generic [ref=e119]: $2,995
+          - generic [ref=e120]:
+            - text: ISC2
+            - heading "(ISC)² CISSP" [level=3] [ref=e121]
+            - paragraph [ref=e122]: Gold standard security certification for experienced professionals.
+        - link "PMI PMP $2,995 PMI PMI PMP Project Management Professional — the global standard in project management." [ref=e123] [cursor=pointer]:
+          - /url: /courses/pmi-pmp-bootcamp
+          - generic [ref=e124]:
+            - img "PMI PMP" [ref=e125]
+            - generic [ref=e126]: $2,995
+          - generic [ref=e127]:
+            - text: PMI
+            - heading "PMI PMP" [level=3] [ref=e128]
+            - paragraph [ref=e129]: Project Management Professional — the global standard in project management.
+      - link "View All Courses" [ref=e131] [cursor=pointer]:
+        - /url: /courses
+    - generic [ref=e134]:
+      - 'heading "COOL & Tuition Assistance: Empowering Career Growth." [level=2] [ref=e135]'
+      - paragraph [ref=e136]: Empower your future today with DoDTC—unlock educational opportunities, earn certifications, and boost your career with COOL & Tuition Assistance.
+      - paragraph [ref=e137]:
+        - text: Reach out to DoD Training Center via Email,
+        - link "info@dodtc.com" [ref=e138] [cursor=pointer]:
+          - /url: mailto:info@dodtc.com
+        - text: ", or by phone to discuss current available options for tuition assistance along with available options for payment plans."
+      - link "Contact Us" [ref=e139] [cursor=pointer]:
+        - /url: /contact
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - heading "Testimonials" [level=2] [ref=e143]
+        - paragraph [ref=e144]: Unveil Inspiring Success Stories from Our Alumni. Listen to the Jaw-Dropping Transformations in Their Careers.
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - img [ref=e148]
+            - img [ref=e150]
+            - img [ref=e152]
+            - img [ref=e154]
+            - img [ref=e156]
+          - paragraph [ref=e158]: “DoDTC's Security Plus course, with instructor Raymond Hughes, offers comprehensive training, including the SQL injection lab, for effective exam prep. The program, supported by mentors like Akyli, goes beyond exams to showcase real-life cybersecurity applications.”
+          - generic [ref=e159]:
+            - paragraph [ref=e160]: Alanis P.
+            - paragraph [ref=e161]: Civilian Alumni
+        - generic [ref=e162]:
+          - generic [ref=e163]:
+            - img [ref=e164]
+            - img [ref=e166]
+            - img [ref=e168]
+            - img [ref=e170]
+            - img [ref=e172]
+          - paragraph [ref=e174]: “Despite initial hesitations, the course exceeded expectations, creating a comfortable learning environment with a knowledgeable and personable instructor, like Ray. His thorough explanations, ample resources, and effective homework preparation ensured a successful outcome, and I confidently passed the test. Highly recommend!”
+          - generic [ref=e175]:
+            - paragraph [ref=e176]: Celeste
+            - paragraph [ref=e177]: Military Alumni
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - img [ref=e180]
+            - img [ref=e182]
+            - img [ref=e184]
+            - img [ref=e186]
+            - img [ref=e188]
+          - paragraph [ref=e190]: “As Ops Director at Leidos, I've relied on DoD training for five years. Military personnel should plan their IT career path, utilize funds for certifications, and emphasize career goals in interviews. DoD training's success rate and networking opportunities make them my top choice.”
+          - generic [ref=e191]:
+            - paragraph [ref=e192]: John H.
+            - paragraph [ref=e193]: Industry Contractor
+      - link "View All Reviews" [ref=e195] [cursor=pointer]:
+        - /url: /reviews
+    - generic [ref=e198]:
+      - generic [ref=e199]:
+        - paragraph [ref=e200]: 5,000+
+        - paragraph [ref=e201]: Students Certified
+      - generic [ref=e202]:
+        - paragraph [ref=e203]: 95%
+        - paragraph [ref=e204]: Certification Exam Pass Rate
+      - generic [ref=e205]:
+        - paragraph [ref=e206]: "2006"
+        - paragraph [ref=e207]: Year Established
+      - generic [ref=e208]:
+        - paragraph [ref=e209]: 5 Star
+        - paragraph [ref=e210]: Student Satisfaction Score
+  - contentinfo [ref=e211]:
+    - generic [ref=e213]:
+      - generic [ref=e214]:
+        - link "DoD Training Center DoD Training Center" [ref=e215] [cursor=pointer]:
+          - /url: /
+          - img "DoD Training Center" [ref=e216]
+          - generic [ref=e217]:
+            - text: DoD Training
+            - text: Center
+        - paragraph [ref=e218]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+        - generic [ref=e219]:
+          - link "Facebook" [ref=e220] [cursor=pointer]:
+            - /url: https://facebook.com
+            - img [ref=e221]
+          - link "Instagram" [ref=e223] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=e224]
+          - link "LinkedIn" [ref=e226] [cursor=pointer]:
+            - /url: https://linkedin.com
+            - img [ref=e227]
+      - generic [ref=e229]:
+        - heading "Quick Links" [level=3] [ref=e230]
+        - list [ref=e231]:
+          - listitem [ref=e232]:
+            - link "Courses" [ref=e233] [cursor=pointer]:
+              - /url: /courses
+          - listitem [ref=e234]:
+            - link "About Us" [ref=e235] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e236]:
+            - link "Contact Us" [ref=e237] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=e238]:
+            - link "Privacy Policy" [ref=e239] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=e240]:
+            - link "Course Catalog" [ref=e241] [cursor=pointer]:
+              - /url: /courses
+          - listitem [ref=e242]:
+            - link "Training Service List" [ref=e243] [cursor=pointer]:
+              - /url: /courses
+      - generic [ref=e244]:
+        - heading "Contact Info" [level=3] [ref=e245]
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - paragraph [ref=e248]: Email
+            - link "info@dodtc.com" [ref=e249] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+          - generic [ref=e250]:
+            - paragraph [ref=e251]: Phone Number
+            - 'link "Main Line/East Coast: (540) 907-2049" [ref=e252] [cursor=pointer]':
+              - /url: tel:+15409072049
+            - 'link "West Coast: 858-215-6174" [ref=e253] [cursor=pointer]':
+              - /url: tel:+18582156174
+          - generic [ref=e254]:
+            - paragraph [ref=e255]: Headquarters
+            - generic [ref=e256]:
+              - text: 475 Aquia Towne Center Drive
+              - text: Suite 105 Stafford, VA 22554
+    - paragraph [ref=e258]: © 2026 DoD Training Center — All Rights Reserved
+  - button "Open Next.js Dev Tools" [ref=e264] [cursor=pointer]:
+    - img [ref=e265]
+  - alert [ref=e268]

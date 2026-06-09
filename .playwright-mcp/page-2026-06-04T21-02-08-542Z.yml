@@ -1,0 +1,220 @@
+- generic [ref=e5]:
+  - generic: 
+  - generic [ref=e7]:
+    - generic [ref=e13]:
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - paragraph [ref=e19]:
+            - link "Training Center Locations" [ref=e20] [cursor=pointer]:
+              - /url: https://dodtc.com/contact-us-new
+      - list [ref=e24]:
+        - listitem [ref=e25]:
+          - paragraph [ref=e26]:
+            - 'link "Head Quarters : (540) 907-2049" [ref=e27] [cursor=pointer]':
+              - /url: tel:5409072049
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - paragraph [ref=e33]:
+            - link "info@dodtc.com" [ref=e34] [cursor=pointer]:
+              - /url: mailto:info@dodtc.com
+    - text: 
+    - generic [ref=e42]:
+      - link "https://dodtc.com" [ref=e47] [cursor=pointer]:
+        - /url: https://dodtc.com
+        - img "DoD_Training _Center" [ref=e49]
+      - list [ref=e50]:
+        - listitem [ref=e51]:
+          - link "Courses" [ref=e52] [cursor=pointer]:
+            - /url: https://dodtc.com/courses-list
+            - generic [ref=e53]:
+              - text: Courses
+              - button "Toggle submenu" [ref=e54]: 
+        - listitem [ref=e55]:
+          - link "Contact Us" [ref=e56] [cursor=pointer]:
+            - /url: https://dodtc.com/contact-us-new
+            - generic [ref=e57]: Contact Us
+        - listitem [ref=e58]:
+          - button "More " [ref=e59] [cursor=pointer]:
+            - text: More
+            - generic [ref=e60]: 
+        - listitem [ref=e61]:
+          - link "Login" [ref=e62] [cursor=pointer]:
+            - /url: https://lms.dodtc.com
+            - generic [ref=e63]: Login
+        - listitem [ref=e64]:
+          - button [ref=e66] [cursor=pointer]:
+            - img [ref=e67]
+        - listitem [ref=e69]:
+          - button "Shopping cart" [ref=e72] [cursor=pointer]:
+            - img [ref=e73]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - img "CompTIA Security+" [ref=e87]
+            - generic [ref=e88]: Upcoming Course
+            - button "Add to wishlist" [ref=e89] [cursor=pointer]:
+              - img [ref=e90]
+          - img "CompTIA Security+ – Image 1" [ref=e93] [cursor=pointer]
+        - generic [ref=e94]:
+          - paragraph [ref=e95]: CompTIA Security+
+          - generic [ref=e96]:
+            - generic [ref=e97]: "5.0"
+            - generic [ref=e98]:
+              - img [ref=e100]
+              - img [ref=e105]
+              - img [ref=e110]
+              - img [ref=e115]
+              - img [ref=e120]
+            - generic [ref=e124]: 7 reviews
+          - paragraph [ref=e127]: $2495.00
+          - generic [ref=e129]:
+            - paragraph [ref=e130]: Quantity
+            - generic [ref=e131]:
+              - button "Decrease quantity" [ref=e132] [cursor=pointer]
+              - textbox "Quantity" [ref=e134]: "1"
+              - button "Increase quantity" [ref=e135] [cursor=pointer]
+          - generic [ref=e138]:
+            - button "Add to Cart" [ref=e139] [cursor=pointer]
+            - button "Buy now" [ref=e140] [cursor=pointer]
+      - generic [ref=e141]:
+        - generic [ref=e142]:
+          - heading "You may also like" [level=2] [ref=e143]
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - button "Add to wishlist" [ref=e148] [cursor=pointer]:
+                - img [ref=e149]
+              - link "CompTIA Cloud+ CompTIA Cloud+ $2395.00" [ref=e151] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/comptia-cloud
+                - generic [ref=e152]:
+                  - img "CompTIA Cloud+" [ref=e154]
+                  - paragraph [ref=e155]: CompTIA Cloud+
+                  - paragraph [ref=e158]: $2395.00
+            - generic [ref=e159]:
+              - button "Add to wishlist" [ref=e160] [cursor=pointer]:
+                - img [ref=e161]
+              - link "CompTIA Security X CompTIA Security X 5.0 (1) $2595.00" [ref=e163] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/comptia-securityx
+                - generic [ref=e164]:
+                  - img "CompTIA Security X" [ref=e166]
+                  - paragraph [ref=e167]: CompTIA Security X
+                  - generic [ref=e168]:
+                    - text: "5.0"
+                    - generic [ref=e169]:
+                      - img [ref=e171]
+                      - img [ref=e176]
+                      - img [ref=e181]
+                      - img [ref=e186]
+                      - img [ref=e191]
+                    - generic [ref=e196]: (1)
+                  - paragraph [ref=e199]: $2595.00
+            - generic [ref=e200]:
+              - button "Add to wishlist" [ref=e201] [cursor=pointer]:
+                - img [ref=e202]
+              - link "CompTIA Network+ CompTIA Network+ $2295.00" [ref=e204] [cursor=pointer]:
+                - /url: https://dodtc.com/product-details/product/comptia-network
+                - generic [ref=e205]:
+                  - img "CompTIA Network+" [ref=e207]
+                  - paragraph [ref=e208]: CompTIA Network+
+                  - paragraph [ref=e211]: $2295.00
+        - generic [ref=e212]:
+          - heading "Customer Reviews" [level=2] [ref=e213]
+          - generic [ref=e214]:
+            - generic [ref=e216]:
+              - heading "Average Ratings" [level=3] [ref=e217]
+              - generic [ref=e218]: 5/5
+              - generic [ref=e220]:
+                - img [ref=e222]
+                - img [ref=e227]
+                - img [ref=e232]
+                - img [ref=e237]
+                - img [ref=e242]
+              - paragraph [ref=e246]: 0 reviews
+            - generic [ref=e248]:
+              - img "Rating star"
+              - heading "Write a review" [level=2] [ref=e249]
+              - paragraph [ref=e250]: Be the first one to review this product
+              - button "Write a review" [ref=e251] [cursor=pointer]
+    - generic [ref=e257]:
+      - heading "Our Clients" [level=2] [ref=e261]
+      - generic [ref=e265]:
+        - generic [ref=e266]:
+          - img "Client 10" [ref=e268] [cursor=pointer]
+          - img "Client 9" [ref=e270] [cursor=pointer]
+          - img "Client 1" [ref=e272] [cursor=pointer]
+          - img "Client 2" [ref=e274] [cursor=pointer]
+          - img "Client 3" [ref=e276] [cursor=pointer]
+          - img "Client 4" [ref=e278] [cursor=pointer]
+          - img "Client 5" [ref=e280] [cursor=pointer]
+          - img "Client 6" [ref=e282] [cursor=pointer]
+          - img "Client 7" [ref=e284] [cursor=pointer]
+          - img "Client 8" [ref=e286] [cursor=pointer]
+          - img "Client 9" [ref=e288] [cursor=pointer]
+          - img "Client 10" [ref=e290] [cursor=pointer]
+          - img "Client 1" [ref=e292] [cursor=pointer]
+          - img "Client 2" [ref=e294] [cursor=pointer]
+        - button "Prev" [ref=e295] [cursor=pointer]:
+          - img "Prev" [ref=e296]
+        - button "Next" [ref=e297] [cursor=pointer]:
+          - img "Next" [ref=e298]
+    - generic [ref=e300]:
+      - generic [ref=e302]:
+        - generic [ref=e304]:
+          - link "https://dodtc.com" [ref=e308] [cursor=pointer]:
+            - /url: https://dodtc.com
+          - paragraph [ref=e313]: Unlock your potential with tailored exam preparation and hands-on training for success in the digital world.
+          - generic [ref=e316]:
+            - link "Facebook" [ref=e317] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61571459169535
+              - img "social media icon" [ref=e318]
+            - link "LinkedIn" [ref=e319] [cursor=pointer]:
+              - /url: https://linkedin.com/company/dodtrainingcenter/
+              - img "social media icon" [ref=e320]
+            - link "Instagram" [ref=e321] [cursor=pointer]:
+              - /url: https://www.instagram.com/dodtraining/
+              - img "social media icon" [ref=e322]
+        - generic [ref=e324]:
+          - heading "Quick Links" [level=1] [ref=e328]
+          - generic [ref=e331]:
+            - paragraph [ref=e332]:
+              - link "Courses" [ref=e333] [cursor=pointer]:
+                - /url: https://dodtc.com/courses-list
+            - paragraph [ref=e334]:
+              - link "About Us" [ref=e335] [cursor=pointer]:
+                - /url: https://dodtc.com/about-us
+            - paragraph [ref=e336]:
+              - link "Contact Us" [ref=e337] [cursor=pointer]:
+                - /url: https://dodtc.com/contact-us-new
+            - paragraph [ref=e338]:
+              - link "Privacy Policy" [ref=e339] [cursor=pointer]:
+                - /url: https://dodtc.com/privacy-policy
+              - link "Course Catalog" [ref=e340] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280a9ee2077eae9dbd57c.pdf
+            - paragraph [ref=e341]:
+              - link "Training Service List" [ref=e342] [cursor=pointer]:
+                - /url: https://storage.googleapis.com/msgsndr/M1M2g1m08bZJjvl6DuHS/media/662280b1049159ab2e27840e.pdf
+        - generic [ref=e344]:
+          - heading "Contact Info" [level=1] [ref=e348]
+          - generic [ref=e351]:
+            - paragraph [ref=e352]:
+              - strong [ref=e353]: EMAIL
+            - paragraph [ref=e354]:
+              - link "info@dodtc.com" [ref=e355] [cursor=pointer]:
+                - /url: mailto:info@dodtc.com
+          - generic [ref=e358]:
+            - paragraph [ref=e359]:
+              - strong [ref=e360]: PHONE NUMBER
+            - paragraph [ref=e361]: "Main Line/East Coast: (540) 907-2049"
+            - paragraph [ref=e362]:
+              - text: "West Coast:"
+              - link "858-215-6174" [ref=e363] [cursor=pointer]:
+                - /url: tel:8582156174
+          - generic [ref=e366]:
+            - paragraph [ref=e367]:
+              - strong [ref=e368]: HEADQUARTERS
+            - paragraph [ref=e369]: 475 Aquia Towne Center Drive, Suite 105 Stafford, VA 22554
+      - paragraph [ref=e377]:
+        - text: © 2024 DoD Training Center - All Rights Reserved, Site By
+        - link "Digital Agency" [ref=e378] [cursor=pointer]:
+          - /url: https://www.mitash.com.au
+        - strong [ref=e379]: MITASH

@@ -1,0 +1,4 @@
+[     364ms] [LOG] started @ https://dodtc.com/:2613
+[     364ms] [ERROR] Login button not found. @ https://dodtc.com/:2634
+[     404ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://dodtc.com/:0
+[    1072ms] [WARNING] Deprecated API for given entry type. @ https://stcdn.leadconnectorhq.com/_preview/ex8L0iU4.js:0
